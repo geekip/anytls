@@ -53,3 +53,14 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Local caches and build outputs
+__pycache__/
+*.py[cod]
+build/
+/dist/
+*.tmp
+*.log
+CMakeUserPresets.json
+.DS_Store
+todo
